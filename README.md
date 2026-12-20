@@ -3,8 +3,6 @@ CS 340 Final Dashboard Code and README
 
 Project Overview
 
-Project Overview
-
 For this project, I developed an interactive dashboard for Grazioso Salvare, an animal rescue organization. The purpose of the dashboard was to help the organization access and analyze animal shelter records to identify animals that could be suitable for different rescue operations.
 
 The project used Python, MongoDB, and JupyterDash to connect a database to an interactive user interface. The dashboard allowed users to filter animal records based on different rescue categories, view information in a data table, and display animal locations on an interactive map. I also implemented a pie chart to help visualize the animal data.
